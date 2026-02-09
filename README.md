@@ -1,6 +1,5 @@
 # Artemis
 **Author**: Keane Flynn\
-**Organization**: Summit Lake Paiute Tribe\
 **Date**: 01/06/2025\
 **Contact**: keaneflynn1@gmail.com
 
@@ -9,24 +8,22 @@
 ## Overview
 Artemis is an IP camera based game cam program written in python that leverages
 the YOLOv9 "Megadetector" model to summarize wildlife findings. The tribe uses
-Reolink IP Cameras that can detect animals and have those files sent via FTP to
-our server in the SCS Data Center. This program will loop through the directory 
-of videos and perform object detection on any present files then delete them 
-once completed. This program is capable of outputting tabular data to either 
-individal json files or to a PostgreSQL database. If the former is selected, 
-images and files will be output under the site and datetime filename prefix. If
-the latter is selected, summarized data and images (broken into byte array 
-format) will all be appended to the selected Postgres database table.
+Reolink IP Cameras that can detect animals and have those files sent via FTP. 
+This program will loop through the directory of videos and perform object detection 
+on any present files then delete them once completed. This program is capable 
+of outputting tabular data to either individal json files or to a PostgreSQL 
+database. If the former is selected, images and files will be output under the 
+site and datetime filename prefix. If the latter is selected, summarized data 
+and images (broken into byte array format) will all be appended to the selected
+Postgres database table.
 
 ## Hardware
 ### Compute
 This software is capable of running on any modern computer. However, like any 
 other software leveraging neural networks, running on dedicated, CUDA-enabled
-Nvidia GPUs will speed up processing by at least an order of magnitude. SLPT 
-staff will primarily run this on the Lambda server with 8 GPUs, dual CPUs, and
-tons of RAM so there will be no issues with bottlenecking. Whether the processing
-is performed on your CPU or GPU is dependent upon if PyTorch was installed with
-GPU backend capabilities; the program will dynamically adapt.
+Nvidia GPUs will speed up processing by at least an order of magnitude. Whether 
+the processing is performed on your CPU or GPU is dependent upon if PyTorch was 
+installed with GPU backend capabilities; the program will dynamically adapt.
 
 ### Video Capture
 As stated previously, the camera chosen for our field applications is the 
@@ -57,7 +54,7 @@ Go to Settings -> Device -> Alarm Settings -> Smart Detection; select the
 following settings:\
 *Person*: 50/100\
 *Vehicle*: 0/100 (if a site is ever picked with vehicle traffic this can be used)\
-*Animal*: 60/100 (good confidence to minimize false positives, adjust as needed)
+*Animal*: 70/100 (good confidence to minimize false positives, adjust as needed)
 
 Go to Settings -> Device -> Info; select the following settings:\
 *Camera Name*: <SITENAME>
@@ -98,7 +95,7 @@ All input parameters can be found using the `python -h` flag
 *Model*: File path to Megadetector (or custom) model.\
 *Confidence Threshold*: 0-1 decimal value for confidence to flag as detection.\
 *GPU Device*: GPUs have device numbers 0-whatever depending upon how many you have,
-please select accordingly. SLPT tribe will use GPU block 0-3 for inference.\
+please select accordingly.\
 *Client File*: Path to text file with lines as follows: 
 *Output Type*: Default is 'postgres' and will append to database, anything else
 entered will output text and image files.\
@@ -115,11 +112,11 @@ written to an individual png file with the same filename prefix as the json.
 ## How To Use
 Issue the following command in your terminal to clone the repository:
 ```
-git clone https://github.com/SummitLakeNRD/Artemis.git
+git clone https://github.com/keaneflynn/Artemis.git
 ```
 *Note: There might be an issue with GitHub large file storage (LFS), if that is
-the case it might be better to simply download the zip file and send the file
-to the desired location via SCP.*
+the case it might be better to simply download the model from the ![MegaDetector
+model zoo](https://microsoft.github.io/CameraTraps/model_zoo/megadetector/)*
 
 You will then need to `cd Artemis/` to change directories into the code 
 repository and create a python virtual environment to install the correct 
