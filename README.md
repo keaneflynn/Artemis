@@ -7,14 +7,14 @@
 
 ## Overview
 Artemis is an IP camera based game cam program written in python that leverages
-the YOLOv9 "Megadetector" model to summarize wildlife findings. The tribe uses
+the YOLOv9 "Megadetector" model to summarize wildlife findings. This project uses
 Reolink IP Cameras that can detect animals and have those files sent via FTP. 
 This program will loop through the directory of videos and perform object detection 
 on any present files then delete them once completed. This program is capable 
 of outputting tabular data to either individal json files or to a PostgreSQL 
 database. If the former is selected, images and files will be output under the 
 site and datetime filename prefix. If the latter is selected, summarized data 
-and images (broken into byte array format) will all be appended to the selected
+and images (broken into byte array format) will all be appended to the specified
 Postgres database table.
 
 ## Hardware
