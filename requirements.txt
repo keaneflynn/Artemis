@@ -1,0 +1,6 @@
+numpy
+opencv_python
+psycopg
+python-dotenv
+torch
+ultralytics

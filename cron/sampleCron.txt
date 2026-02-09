@@ -1,0 +1,1 @@
+0 */4 * * * /path/to/Artemis/bin/python /path/to/Artemis/artemis.py /path/to/FTP/dir/ /path/to/Artemis/models/model.pt 0.4 1 /path/to/Artemis/src/.clients --output_type postgres --output_with_bounding_boxes no > /path/to/Artemis/errorLogs/output.log 2>&1
