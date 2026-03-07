@@ -1,0 +1,20 @@
+{
+	"alpha": 
+	{
+		"latitude": 9.99999,
+		"longitude": -9.99999,
+		"ip_address": "10.10.10.1"
+	},
+	"bravo":
+	{
+		"latitude": 8.88888,
+		"longitude": -8.88888,
+		"ip_address": "10.10.10.2"
+	},
+	"charlie":
+	{
+		"latitude": 7.77777,
+		"longitude": -7.77777,
+		"ip_address": "10.10.10.3"
+	}
+}
