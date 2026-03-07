@@ -104,7 +104,7 @@ please select accordingly.\
         "latitude": 9.99999,
         "longitude": -9.99999,
         "ip_address": "10.10.10.1"
-	   },
+	},
     "bravo":
     {
         "latitude": 8.88888,
