@@ -97,6 +97,28 @@ All input parameters can be found using the `python -h` flag
 *GPU Device*: GPUs have device numbers 0-whatever depending upon how many you have,
 please select accordingly.\
 *Client File*: Path to text file with lines as follows: 
+```
+{
+    "alpha":
+    {
+        "latitude": 9.99999,
+        "longitude": -9.99999,
+        "ip_address": "10.10.10.1"
+	   },
+    "bravo":
+    {
+        "latitude": 8.88888,
+        "longitude": -8.88888,
+        "ip_address": "10.10.10.2"
+    },
+    "charlie":
+    {
+        "latitude": 7.77777,
+        "longitude": -7.77777,
+        "ip_address": "10.10.10.3"
+    }
+}
+```
 *Output Type*: Default is 'postgres' and will append to database, anything else
 entered will output text and image files.\
 *Output with Bounding Boxes*: Default is 'no' and images will not have boxes
