@@ -137,8 +137,8 @@ Issue the following command in your terminal to clone the repository:
 git clone https://github.com/keaneflynn/Artemis.git
 ```
 *Note: There might be an issue with GitHub large file storage (LFS), if that is
-the case it might be better to simply download the model from the ![MegaDetector
-model zoo](https://microsoft.github.io/CameraTraps/model_zoo/megadetector/)*
+the case it might be better to simply download the model from the [MegaDetector
+model zoo]([https://microsoft.github.io/CameraTraps/model_zoo/megadetector/])*
 
 You will then need to `cd Artemis/` to change directories into the code 
 repository and create a python virtual environment to install the correct 
